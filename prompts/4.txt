@@ -1,0 +1,12 @@
+Read two things: my retention analysis (~/claude-retention-teardown/instagram/accounts/, or ~/retention/my-retention.md if I used screenshots) and today's ideas from my creator newspaper (the newest file in ~/.claude/skills/creator-newspaper/ideas/).
+
+Based on all the retention data about which of my posts did well and which did not, which of these 10 ideas should I actually film?
+
+Work like a content team. Have one agent argue for each idea using my own retention numbers, one agent look for the second where my viewers would leave, and then pick the top 4 yourself. If my data is too thin to be sure, say so.
+
+For each of the 4 give me:
+- why it fits what already holds my viewers, with the Reel and the numbers that show it
+- how to film it: what is on screen in the first second, and what changes on screen where my viewers usually leave
+- the full script, word for word, in the way I actually talk (use the transcripts of my own Reels), with the hook first and one call to action at the end
+
+Save the scripts in ~/scripts-to-film/ with today's date. I am going to film them word for word. Two days after I post one, I will ask you to check its retention against what you predicted, and you will use what we learn for the next ones.

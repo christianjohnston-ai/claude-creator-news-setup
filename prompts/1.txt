@@ -1,0 +1,13 @@
+Install the creator-newspaper skill from https://github.com/christianjohnston-ai/claude-creator-newspaper into ~/.claude/skills/creator-newspaper. If it is already there, update it and keep my config.json, .env and data. Then read its SKILL.md and set me up, one step at a time.
+
+My niche: [YOUR NICHE]
+Creators to track: [YOUR 15 TO 25 CREATORS]
+
+If I gave you fewer than 15 creators, find more who are winning in my niche right now, show me who they are and why, and let me pick.
+
+The newspaper I want every morning:
+1. Which posts from the last few days are going viral, with the first line they said, word for word, and why it worked.
+2. Which topics are already crowded, so I do not film the same thing as everyone else.
+3. The big industry news from the last 48 hours, from the web and X, and which of it none of my creators has covered yet.
+
+Show me what it will cost before anything runs. Make my first newspaper with me now and open it. When I like it, set it up to run by itself every morning.

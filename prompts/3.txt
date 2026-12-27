@@ -1,0 +1,12 @@
+I want a retention analysis of the Reels I have posted: second by second, exactly where I lost the audience, and what I was saying at that moment.
+
+First check my computer. If it is a Mac with an Apple chip (M1 or newer) and macOS 14 or later:
+1. Clone https://github.com/christianjohnston-ai/claude-retention-teardown into ~/claude-retention-teardown (git pull if it is already there).
+2. Read ~/claude-retention-teardown/SETUP.md and follow it one step at a time for Instagram only (skip its TikTok steps 11 and 12). Stop at every step marked YOU DO THIS until I say done.
+3. Run my first teardown. It reads up to 20 Reels per run, so tell me when to run it again until all of my Reels are in.
+
+If my computer cannot run it, do it from screenshots instead:
+1. Tell me how to open the retention graph on a Reel in the Instagram app, and ask me for a screenshot of it, plus the video or its script, for my last 10 Reels.
+2. For each Reel, read the graph and list the moments where viewers left fastest, next to the words I was saying then. Say when a graph is too rough to read exactly. Never guess a number.
+3. Compare my best Reels with my worst: what do the ones that held people do that the others do not?
+4. Save it all in ~/retention/my-retention.md and add to it each time I send another Reel.
